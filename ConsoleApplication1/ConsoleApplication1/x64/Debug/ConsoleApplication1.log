@@ -1,2 +1,5 @@
 ﻿  ConsoleApplication1.cpp
+C:\Users\RubenPinedaMiralles\Documents\SistemesRepo\ConsoleApplication1\ConsoleApplication1\Threads_1\Threads_1.h(125,20): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'ConsoleApplication1.cpp')
+  
   ConsoleApplication1.vcxproj -> C:\Users\RubenPinedaMiralles\Documents\SistemesRepo\ConsoleApplication1\x64\Debug\ConsoleApplication1.exe
